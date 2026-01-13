@@ -1,0 +1,99 @@
+\documentclass[12pt]{article}
+
+\usepackage{fancyhdr,amsfonts,graphicx,amsmath,url,hyperref,enumerate}
+\usepackage{amssymb}
+\usepackage[right=2.5cm,left=2.5cm,top=2.5cm,bottom=2.5cm]{geometry}
+
+\usepackage[
+backend=biber,
+style=authoryear,
+ maxcitenames=1]{biblatex}
+
+\addbibresource{references.bib}
+
+
+\pagestyle{fancy}
+%\lhead{Memorial University of Newfoundland}
+%\rhead{Department of Mathematics and Statistics}
+%\renewcommand{\headrulewidth}{0.4pt}
+%
+%\lfoot{Mathematics 2130}
+%\cfoot{}
+%\rfoot{Fall 2015, Project 1}
+\renewcommand{\footrulewidth}{0.4pt}
+
+\begin{document}
+\begin{titlepage}
+\vspace*{2in}
+\begin{center}
+{\LARGE Exploratory Review on the Usage of Physics-Informed Neural Networks for Ordinary and Partial Differential Equations}
+\end{center}
+
+\vspace{2cm}
+
+% \abstract{}
+
+\vspace{3in}
+\begin{flushright}
+\begin{tabular}{l}
+Project Proposal \\
+Mathematics 3030\\
+Submitted by: Kamal Ali\\
+Submitted to: Alex Bihlo\\
+\today
+\end{tabular}
+\end{flushright}
+
+
+\end{titlepage}
+
+
+\lhead{Project 1}
+\rhead{M2130}
+\lfoot{Kamal Ali}
+\rfoot{\thepage}
+%\underheadoverfoot
+
+\section{Project Premise}
+
+In our proposed paper, we explore the application and usefulness of using Physics-Informed Neural Networks \parencite{raissi} (PINNs) to simulate mathematical models. We additionally compare the usage of PINNs to using traditional modelling techniques such as deterministic, stochastic, and data-driven methods. We solve and simulate dynamical systems of increasing complexity; starting with a basic linear regression model, then with a deterministic non-linear Ordinary Differential Equation (ODE), and concluding with a reaction-diffusion Partial Differential Equation (PDE). This paper will evaluate the performance, training dynamics, and computational cost of PINNs along with exploring their limitations compared to classical methods.
+\subsection{The Core Research Questions}
+\begin{enumerate}
+    \item How does the solution accuracy and computational cost of a PINN compare to numerical solvers such as the Runge-Kutta method for ODEs, and finite difference for PDEs?
+    \item Can a PINN generalize to unseen parameter regimes, such as different feed/kill rates for the Gray-Scott PDE? If so, under what conditions and what are the limitations?
+    \item How difficult is it to train and use a PINN? Is there a Pareto frontier for comparing much training is necessary for a PINN to reach an acceptable level of accuracy?
+    \item Are there well-known training instabilities for PINNs? 
+    \item How well do PINNs scale in their ability to represent higher-dimensional systems?
+\end{enumerate}
+
+\section{Planned Methodology}
+
+\subsection{Part 1: Literature Review}
+
+We will be: 
+\begin{enumerate}
+    \item Review existing numerical methods for solving differential equations.
+    \item Conducting a search on Google Scholar to find recent literature on the application of PINNs.
+\end{enumerate}
+
+
+\subsection{Ordinary Differential Equations}
+
+We will implement and numerically solve an ODE, and then compare the results across multiple initial conditions against the results of a PINN.
+
+\subsection{Partial Differential Equations}
+
+We will implement and numerically solve a PDE, and then compare the results across multiple initial conditions against the results of a PINN.
+
+Additionally, if time permits, we will derive the PDE residuals for the Gray-Scott method in order to construct a loss function and use it to train a small PINN.
+
+\subsection{Analysis}
+
+The results of the previous subsections will be analyzed and our key findings presented.
+
+\section{Conclusion}
+
+We summarize the process and results of the paper, reflect on what more could be done to further the research, and identify key limitations faced during the research.
+
+\printbibliography
+\end{document}
