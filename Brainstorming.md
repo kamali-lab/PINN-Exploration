@@ -1,6 +1,6 @@
 ### **Project Phase Roadmap**
 
-- **Math Needed:**: Explicitly derive the residuals ($f = 0$) for the whichever dynamical systems I choose (VDP Oscillator & Gray-Scott??). For the **Van der Pol Oscillator,** focus on the second-order terms, and for the **Gray-Scott Model,** use the non-linear reaction terms $uv^2$  and the Laplacian $\nabla^2$.
+- **Math Needed:**: Explicitly derive the residuals ($f = 0$) for the whichever dynamical systems I choose (maybe VDP Oscillator & Gray-Scott??). For the Van der Pol Oscillator, focus on the second-order terms, and for the Gray-Scott Model, use the non-linear reaction terms $uv^2$  and the Laplacian $\nabla^2$.
 
 - **Traditional Baseline Implementation:** Use the existing finite difference solver (or maybe rewrite from scratch to remind myself?) for the Gray-Scott model as a GTFA benchmark. Record high-precision/resolution performance metrics like accuracy, memory, and time with PyTorch to find the "cost" side of the Pareto frontier (<-- **Look up more info on PF.**)
 
